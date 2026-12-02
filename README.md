@@ -1,0 +1,1 @@
+# gasuketupuriketu555.github.io
